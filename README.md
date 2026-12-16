@@ -13,7 +13,7 @@ mcode login --region global
 
 Complete sign-in in your browser. Use an account with MiniMax M4 access and available credits. Subscribe if needed. [MiniMax Token Plan](https://platform.minimax.io/subscribe/token-plan)
 
-From the project root, start JupyterLab in an isolated environment and run all cells. The first code cell installs the experiment dependencies.
+From the project root, start JupyterLab in an isolated environment and run all cells. On Windows, run these commands from your WSL terminal. The first code cell installs the experiment dependencies. Each run creates a fresh workspace under `sales-etl-work/`.
 
 ```bash
 python -m pip install jupyterlab
@@ -28,6 +28,7 @@ python -m jupyterlab minimax-m4-self-healing-etl.ipynb
 
 ## Results
 
-The first repair handled renamed columns and invalid dates and quantities (**5 tests passed**). The second added decimal-comma price parsing (**6 tests passed**).
+- **Batch 1 — Day 1 sales.** The agent handled renamed columns and quarantined invalid dates and quantities. **5 tests passed.**
+- **Batch 2 — Day 2 price formats.** The same agent session added decimal-comma parsing, then the notebook reran both test files. **6 tests passed.**
 
 The combined run produced **8 accepted sales**, **6 quarantined rows**, and **$1,349.50** in revenue. The two repair turns took **61 seconds**, with an estimated pay-as-you-go equivalent of **$0.0439**.
