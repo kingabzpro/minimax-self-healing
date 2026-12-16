@@ -1,0 +1,3 @@
+sale_id,store_id,sale_date,quantity,unit_price
+N100,north,2026-08-17,2,12.50
+N101,north,2026-08-17,1,8.00

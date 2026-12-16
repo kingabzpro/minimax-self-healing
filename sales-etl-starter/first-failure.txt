@@ -1,0 +1,19 @@
+.FFFF                                                                    [100%]
+================================== FAILURES ===================================
+E   KeyError: "['sale_date', 'quantity'] not in index"
+pandas\core\indexes\base.py:6355: KeyError: "['sale_date', 'quantity'] not in index"
+E   ValueError: day is out of range for month. You might want to try:
+        - passing `format` if your strings have a consistent format;
+        - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+        - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+pandas/_libs/tslibs/strptime.pyx:817: ValueError: day is out of range for month. You might want to try:
+E   ValueError: invalid literal for int() with base 10: 'three'
+pandas\core\dtypes\astype.py:134: ValueError: invalid literal for int() with base 10: 'three'
+E   KeyError: "['sale_date', 'quantity'] not in index"
+pandas\core\indexes\base.py:6355: KeyError: "['sale_date', 'quantity'] not in index"
+=========================== short test summary info ===========================
+FAILED test_pipeline.py::test_renamed_fields - KeyError: "['sale_date', 'quan...
+FAILED test_pipeline.py::test_invalid_date_is_quarantined - ValueError: day i...
+FAILED test_pipeline.py::test_invalid_quantities_are_quarantined - ValueError...
+FAILED test_pipeline.py::test_mixed_batch_reconciles - KeyError: "['sale_date...
+4 failed, 1 passed in 0.53s

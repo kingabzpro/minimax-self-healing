@@ -1,0 +1,5 @@
+sale_id,store_id,sale_date,quantity,unit_price
+C500,central,2026-08-18,2,"12,50"
+C501,central,2026-08-18,1,"1.234,50"
+C502,central,2026-08-18,2,"12.34,50"
+C503,central,2026-08-18,1,"1,234.50"

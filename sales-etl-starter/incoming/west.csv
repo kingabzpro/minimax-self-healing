@@ -1,0 +1,5 @@
+sale_id,store_id,sale_date,quantity,unit_price
+W400,west,2026-08-17,1,11.75
+W401,west,2026-08-17,three,4.00
+W402,west,2026-08-17,0,9.00
+W403,west,2026-08-17,1.5,4.00

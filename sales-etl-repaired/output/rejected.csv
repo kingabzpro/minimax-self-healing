@@ -1,0 +1,7 @@
+sale_id,source_file,reason
+E301,east.csv,invalid_date
+W401,west.csv,invalid_quantity
+W402,west.csv,invalid_quantity
+W403,west.csv,invalid_quantity
+C502,central.csv,invalid_unit_price
+C503,central.csv,invalid_unit_price
